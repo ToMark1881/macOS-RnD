@@ -1,8 +1,8 @@
 //
 //  ContentView.swift
-//  RnD
+//  MenuBarSystemStatus
 //
-//  Created by Vladyslav Vdovychenko on 27.05.2026.
+//  Created by Vladyslav Vdovychenko on 06.06.2026.
 //
 
 import SwiftUI

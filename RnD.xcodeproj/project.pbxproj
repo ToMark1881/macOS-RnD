@@ -6,20 +6,193 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7D2671A22FCE091D003B226F /* XPCFilePreview.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7D2671992FCE091D003B226F /* XPCFilePreview.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7D4C3F482FCDF6F000F3D24C /* XPCFoundation.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7D4C3F3C2FCDF6F000F3D24C /* XPCFoundation.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7DECA9A82FD058A500807B1D /* XPCSystemInfo.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7D2671A02FCE091D003B226F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DD4797B2FC726950041AA80 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7D2671982FCE091D003B226F;
+			remoteInfo = XPCFilePreview;
+		};
+		7D4C3F452FCDF6F000F3D24C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DD4797B2FC726950041AA80 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7D4C3F3B2FCDF6F000F3D24C;
+			remoteInfo = XPCFoundation;
+		};
+		7DECA9A62FD058A500807B1D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DD4797B2FC726950041AA80 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DECA99C2FD058A500807B1D;
+			remoteInfo = XPCSystemInfo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7D4C3F472FCDF6F000F3D24C /* Embed XPC Services */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/XPCServices";
+			dstSubfolderSpec = 16;
+			files = (
+				7D2671A22FCE091D003B226F /* XPCFilePreview.xpc in Embed XPC Services */,
+				7DECA9A82FD058A500807B1D /* XPCSystemInfo.xpc in Embed XPC Services */,
+				7D4C3F482FCDF6F000F3D24C /* XPCFoundation.xpc in Embed XPC Services */,
+			);
+			name = "Embed XPC Services";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		7DD479832FC726950041AA80 /* RnD.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RnD.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D2671992FCE091D003B226F /* XPCFilePreview.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = XPCFilePreview.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D4C3F3C2FCDF6F000F3D24C /* XPCFoundation.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = XPCFoundation.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D97EC2C2FD47D3500B3A44E /* MenuBarSystemStatus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MenuBarSystemStatus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DA625A42FCDB8CA00D6179B /* XPC-main.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "XPC-main.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = XPCSystemInfo.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7D2671A62FCE091D003B226F /* Exceptions for "XPCFilePreview" folder in "XPCFilePreview" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7D2671982FCE091D003B226F /* XPCFilePreview */;
+		};
+		7D4C3F4C2FCDF6F000F3D24C /* Exceptions for "XPCFoundation" folder in "XPCFoundation" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7D4C3F3B2FCDF6F000F3D24C /* XPCFoundation */;
+		};
+		7D4C3F4E2FCDF73F00F3D24C /* Exceptions for "XPCFoundation" folder in "XPC-main" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				XPCFoundationProtocol.swift,
+			);
+			target = 7DA625A32FCDB8CA00D6179B /* XPC-main */;
+		};
+		7DB733362FCEBD870077DBB4 /* Exceptions for "XPC-main" folder in "XPCFoundation" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				XPCConstants.swift,
+			);
+			target = 7D4C3F3B2FCDF6F000F3D24C /* XPCFoundation */;
+		};
+		7DB733372FCEBD870077DBB4 /* Exceptions for "XPC-main" folder in "XPCFilePreview" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				XPCConstants.swift,
+			);
+			target = 7D2671982FCE091D003B226F /* XPCFilePreview */;
+		};
+		7DB733392FCEBE310077DBB4 /* Exceptions for "XPCFilePreview" folder in "XPC-main" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				XPCFilePreviewTypes.swift,
+			);
+			target = 7DA625A32FCDB8CA00D6179B /* XPC-main */;
+		};
+		7DECA9AC2FD058A500807B1D /* Exceptions for "XPCSystemInfo" folder in "XPCSystemInfo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7DECA99C2FD058A500807B1D /* XPCSystemInfo */;
+		};
+		7DECA9B02FD059F400807B1D /* Exceptions for "XPCSystemInfo" folder in "XPC-main" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				XPCSystemInfoProtocol.swift,
+			);
+			target = 7DA625A32FCDB8CA00D6179B /* XPC-main */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7DD479852FC726950041AA80 /* RnD */ = {
+		7D26719A2FCE091D003B226F /* XPCFilePreview */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RnD;
+			exceptions = (
+				7DB733392FCEBE310077DBB4 /* Exceptions for "XPCFilePreview" folder in "XPC-main" target */,
+				7D2671A62FCE091D003B226F /* Exceptions for "XPCFilePreview" folder in "XPCFilePreview" target */,
+			);
+			path = XPCFilePreview;
+			sourceTree = "<group>";
+		};
+		7D4C3F3D2FCDF6F000F3D24C /* XPCFoundation */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7D4C3F4E2FCDF73F00F3D24C /* Exceptions for "XPCFoundation" folder in "XPC-main" target */,
+				7D4C3F4C2FCDF6F000F3D24C /* Exceptions for "XPCFoundation" folder in "XPCFoundation" target */,
+			);
+			path = XPCFoundation;
+			sourceTree = "<group>";
+		};
+		7D97EC2D2FD47D3500B3A44E /* MenuBarSystemStatus */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MenuBarSystemStatus;
+			sourceTree = "<group>";
+		};
+		7DA625A52FCDB8CA00D6179B /* XPC-main */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7DB733362FCEBD870077DBB4 /* Exceptions for "XPC-main" folder in "XPCFoundation" target */,
+				7DB733372FCEBD870077DBB4 /* Exceptions for "XPC-main" folder in "XPCFilePreview" target */,
+			);
+			path = "XPC-main";
+			sourceTree = "<group>";
+		};
+		7DECA99E2FD058A500807B1D /* XPCSystemInfo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7DECA9B02FD059F400807B1D /* Exceptions for "XPCSystemInfo" folder in "XPC-main" target */,
+				7DECA9AC2FD058A500807B1D /* Exceptions for "XPCSystemInfo" folder in "XPCSystemInfo" target */,
+			);
+			path = XPCSystemInfo;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		7DD479802FC726950041AA80 /* Frameworks */ = {
+		7D2671962FCE091D003B226F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D4C3F392FCDF6F000F3D24C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D97EC292FD47D3500B3A44E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DA625A12FCDB8CA00D6179B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DECA99A2FD058A500807B1D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -32,7 +205,11 @@
 		7DD4797A2FC726950041AA80 = {
 			isa = PBXGroup;
 			children = (
-				7DD479852FC726950041AA80 /* RnD */,
+				7DA625A52FCDB8CA00D6179B /* XPC-main */,
+				7D4C3F3D2FCDF6F000F3D24C /* XPCFoundation */,
+				7D26719A2FCE091D003B226F /* XPCFilePreview */,
+				7DECA99E2FD058A500807B1D /* XPCSystemInfo */,
+				7D97EC2D2FD47D3500B3A44E /* MenuBarSystemStatus */,
 				7DD479842FC726950041AA80 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +217,11 @@
 		7DD479842FC726950041AA80 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				7DD479832FC726950041AA80 /* RnD.app */,
+				7DA625A42FCDB8CA00D6179B /* XPC-main.app */,
+				7D4C3F3C2FCDF6F000F3D24C /* XPCFoundation.xpc */,
+				7D2671992FCE091D003B226F /* XPCFilePreview.xpc */,
+				7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */,
+				7D97EC2C2FD47D3500B3A44E /* MenuBarSystemStatus.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,27 +229,119 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		7DD479822FC726950041AA80 /* RnD */ = {
+		7D2671982FCE091D003B226F /* XPCFilePreview */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 7DD4798E2FC726950041AA80 /* Build configuration list for PBXNativeTarget "RnD" */;
+			buildConfigurationList = 7D2671A52FCE091D003B226F /* Build configuration list for PBXNativeTarget "XPCFilePreview" */;
 			buildPhases = (
-				7DD4797F2FC726950041AA80 /* Sources */,
-				7DD479802FC726950041AA80 /* Frameworks */,
-				7DD479812FC726950041AA80 /* Resources */,
+				7D2671952FCE091D003B226F /* Sources */,
+				7D2671962FCE091D003B226F /* Frameworks */,
+				7D2671972FCE091D003B226F /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				7DD479852FC726950041AA80 /* RnD */,
+				7D26719A2FCE091D003B226F /* XPCFilePreview */,
 			);
-			name = RnD;
+			name = XPCFilePreview;
 			packageProductDependencies = (
 			);
-			productName = RnD;
-			productReference = 7DD479832FC726950041AA80 /* RnD.app */;
+			productName = XPCFilePreview;
+			productReference = 7D2671992FCE091D003B226F /* XPCFilePreview.xpc */;
+			productType = "com.apple.product-type.xpc-service";
+		};
+		7D4C3F3B2FCDF6F000F3D24C /* XPCFoundation */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D4C3F492FCDF6F000F3D24C /* Build configuration list for PBXNativeTarget "XPCFoundation" */;
+			buildPhases = (
+				7D4C3F382FCDF6F000F3D24C /* Sources */,
+				7D4C3F392FCDF6F000F3D24C /* Frameworks */,
+				7D4C3F3A2FCDF6F000F3D24C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7D4C3F3D2FCDF6F000F3D24C /* XPCFoundation */,
+			);
+			name = XPCFoundation;
+			packageProductDependencies = (
+			);
+			productName = XPCFoundation;
+			productReference = 7D4C3F3C2FCDF6F000F3D24C /* XPCFoundation.xpc */;
+			productType = "com.apple.product-type.xpc-service";
+		};
+		7D97EC2B2FD47D3500B3A44E /* MenuBarSystemStatus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D97EC362FD47D3600B3A44E /* Build configuration list for PBXNativeTarget "MenuBarSystemStatus" */;
+			buildPhases = (
+				7D97EC282FD47D3500B3A44E /* Sources */,
+				7D97EC292FD47D3500B3A44E /* Frameworks */,
+				7D97EC2A2FD47D3500B3A44E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7D97EC2D2FD47D3500B3A44E /* MenuBarSystemStatus */,
+			);
+			name = MenuBarSystemStatus;
+			packageProductDependencies = (
+			);
+			productName = MenuBarSystemStatus;
+			productReference = 7D97EC2C2FD47D3500B3A44E /* MenuBarSystemStatus.app */;
 			productType = "com.apple.product-type.application";
+		};
+		7DA625A32FCDB8CA00D6179B /* XPC-main */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DA625AC2FCDB8CB00D6179B /* Build configuration list for PBXNativeTarget "XPC-main" */;
+			buildPhases = (
+				7DA625A02FCDB8CA00D6179B /* Sources */,
+				7DA625A12FCDB8CA00D6179B /* Frameworks */,
+				7DA625A22FCDB8CA00D6179B /* Resources */,
+				7D4C3F472FCDF6F000F3D24C /* Embed XPC Services */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7D4C3F462FCDF6F000F3D24C /* PBXTargetDependency */,
+				7D2671A12FCE091D003B226F /* PBXTargetDependency */,
+				7DECA9A72FD058A500807B1D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7DA625A52FCDB8CA00D6179B /* XPC-main */,
+			);
+			name = "XPC-main";
+			packageProductDependencies = (
+			);
+			productName = "XPC-main";
+			productReference = 7DA625A42FCDB8CA00D6179B /* XPC-main.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7DECA99C2FD058A500807B1D /* XPCSystemInfo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DECA9A92FD058A500807B1D /* Build configuration list for PBXNativeTarget "XPCSystemInfo" */;
+			buildPhases = (
+				7DECA9992FD058A500807B1D /* Sources */,
+				7DECA99A2FD058A500807B1D /* Frameworks */,
+				7DECA99B2FD058A500807B1D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7DECA99E2FD058A500807B1D /* XPCSystemInfo */,
+			);
+			name = XPCSystemInfo;
+			packageProductDependencies = (
+			);
+			productName = XPCSystemInfo;
+			productReference = 7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */;
+			productType = "com.apple.product-type.xpc-service";
 		};
 /* End PBXNativeTarget section */
 
@@ -80,7 +353,19 @@
 				LastSwiftUpdateCheck = 2640;
 				LastUpgradeCheck = 2640;
 				TargetAttributes = {
-					7DD479822FC726950041AA80 = {
+					7D2671982FCE091D003B226F = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					7D4C3F3B2FCDF6F000F3D24C = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					7D97EC2B2FD47D3500B3A44E = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					7DA625A32FCDB8CA00D6179B = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					7DECA99C2FD058A500807B1D = {
 						CreatedOnToolsVersion = 26.4.1;
 					};
 				};
@@ -99,13 +384,45 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				7DD479822FC726950041AA80 /* RnD */,
+				7DA625A32FCDB8CA00D6179B /* XPC-main */,
+				7D4C3F3B2FCDF6F000F3D24C /* XPCFoundation */,
+				7D2671982FCE091D003B226F /* XPCFilePreview */,
+				7DECA99C2FD058A500807B1D /* XPCSystemInfo */,
+				7D97EC2B2FD47D3500B3A44E /* MenuBarSystemStatus */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		7DD479812FC726950041AA80 /* Resources */ = {
+		7D2671972FCE091D003B226F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D4C3F3A2FCDF6F000F3D24C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D97EC2A2FD47D3500B3A44E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DA625A22FCDB8CA00D6179B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DECA99B2FD058A500807B1D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -115,7 +432,35 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		7DD4797F2FC726950041AA80 /* Sources */ = {
+		7D2671952FCE091D003B226F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D4C3F382FCDF6F000F3D24C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D97EC282FD47D3500B3A44E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DA625A02FCDB8CA00D6179B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DECA9992FD058A500807B1D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -124,7 +469,299 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		7D2671A12FCE091D003B226F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7D2671982FCE091D003B226F /* XPCFilePreview */;
+			targetProxy = 7D2671A02FCE091D003B226F /* PBXContainerItemProxy */;
+		};
+		7D4C3F462FCDF6F000F3D24C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7D4C3F3B2FCDF6F000F3D24C /* XPCFoundation */;
+			targetProxy = 7D4C3F452FCDF6F000F3D24C /* PBXContainerItemProxy */;
+		};
+		7DECA9A72FD058A500807B1D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DECA99C2FD058A500807B1D /* XPCSystemInfo */;
+			targetProxy = 7DECA9A62FD058A500807B1D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		7D2671A32FCE091D003B226F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XPCFilePreview/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XPCFilePreview;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.XPCFilePreview;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7D2671A42FCE091D003B226F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XPCFilePreview/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XPCFilePreview;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.XPCFilePreview;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7D4C3F4A2FCDF6F000F3D24C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XPCFoundation/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XPCFoundation;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.XPCFoundation;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7D4C3F4B2FCDF6F000F3D24C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XPCFoundation/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XPCFoundation;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.XPCFoundation;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7D97EC342FD47D3600B3A44E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.MenuBarSystemStatus;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7D97EC352FD47D3600B3A44E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.MenuBarSystemStatus;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7DA625AD2FCDB8CB00D6179B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tomark.XPC-main";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7DA625AE2FCDB8CB00D6179B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tomark.XPC-main";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 		7DD4798C2FC726950041AA80 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -245,64 +882,72 @@
 			};
 			name = Release;
 		};
-		7DD4798F2FC726950041AA80 /* Debug */ = {
+		7DECA9AA2FD058A500807B1D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 839QV4DU65;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XPCSystemInfo/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XPCSystemInfo;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.RnD;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.XPCSystemInfo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
-		7DD479902FC726950041AA80 /* Release */ = {
+		7DECA9AB2FD058A500807B1D /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 839QV4DU65;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = XPCSystemInfo/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = XPCSystemInfo;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.RnD;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.XPCSystemInfo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -312,6 +957,42 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		7D2671A52FCE091D003B226F /* Build configuration list for PBXNativeTarget "XPCFilePreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D2671A32FCE091D003B226F /* Debug */,
+				7D2671A42FCE091D003B226F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D4C3F492FCDF6F000F3D24C /* Build configuration list for PBXNativeTarget "XPCFoundation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D4C3F4A2FCDF6F000F3D24C /* Debug */,
+				7D4C3F4B2FCDF6F000F3D24C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D97EC362FD47D3600B3A44E /* Build configuration list for PBXNativeTarget "MenuBarSystemStatus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D97EC342FD47D3600B3A44E /* Debug */,
+				7D97EC352FD47D3600B3A44E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7DA625AC2FCDB8CB00D6179B /* Build configuration list for PBXNativeTarget "XPC-main" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DA625AD2FCDB8CB00D6179B /* Debug */,
+				7DA625AE2FCDB8CB00D6179B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		7DD4797E2FC726950041AA80 /* Build configuration list for PBXProject "RnD" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -321,11 +1002,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		7DD4798E2FC726950041AA80 /* Build configuration list for PBXNativeTarget "RnD" */ = {
+		7DECA9A92FD058A500807B1D /* Build configuration list for PBXNativeTarget "XPCSystemInfo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7DD4798F2FC726950041AA80 /* Debug */,
-				7DD479902FC726950041AA80 /* Release */,
+				7DECA9AA2FD058A500807B1D /* Debug */,
+				7DECA9AB2FD058A500807B1D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
