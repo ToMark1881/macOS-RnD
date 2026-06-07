@@ -10,6 +10,7 @@
 		7D2671A22FCE091D003B226F /* XPCFilePreview.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7D2671992FCE091D003B226F /* XPCFilePreview.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		7D4C3F482FCDF6F000F3D24C /* XPCFoundation.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7D4C3F3C2FCDF6F000F3D24C /* XPCFoundation.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		7D7CB2B02FD5670600BFB76F /* MenuBarSystemStatusDaemon in Resources */ = {isa = PBXBuildFile; fileRef = 7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */; };
+		7D7CB2B32FD56BC900BFB76F /* MenuBarSystemStatusDaemon in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		7DECA9A82FD058A500807B1D /* XPCSystemInfo.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
@@ -64,6 +65,16 @@
 			dstPath = Contents/Library/LaunchDaemons;
 			dstSubfolderSpec = 1;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D7CB2B22FD56BBF00BFB76F /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				7D7CB2B32FD56BC900BFB76F /* MenuBarSystemStatusDaemon in CopyFiles */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -346,6 +357,7 @@
 				7D97EC292FD47D3500B3A44E /* Frameworks */,
 				7D97EC2A2FD47D3500B3A44E /* Resources */,
 				7D7CB2A02FD5618900BFB76F /* CopyFiles */,
+				7D7CB2B22FD56BBF00BFB76F /* CopyFiles */,
 			);
 			buildRules = (
 			);
@@ -730,10 +742,9 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 839QV4DU65;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -763,10 +774,9 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 839QV4DU65;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
