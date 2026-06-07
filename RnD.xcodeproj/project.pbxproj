@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		7D2671A22FCE091D003B226F /* XPCFilePreview.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7D2671992FCE091D003B226F /* XPCFilePreview.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		7D4C3F482FCDF6F000F3D24C /* XPCFoundation.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7D4C3F3C2FCDF6F000F3D24C /* XPCFoundation.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7D7CB2B02FD5670600BFB76F /* MenuBarSystemStatusDaemon in Resources */ = {isa = PBXBuildFile; fileRef = 7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */; };
 		7DECA9A82FD058A500807B1D /* XPCSystemInfo.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
@@ -26,6 +27,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 7D4C3F3B2FCDF6F000F3D24C;
 			remoteInfo = XPCFoundation;
+		};
+		7D7CB2AE2FD566DC00BFB76F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DD4797B2FC726950041AA80 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7D97EC3C2FD4806800B3A44E;
+			remoteInfo = MenuBarSystemStatusDaemon;
 		};
 		7DECA9A62FD058A500807B1D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -50,12 +58,31 @@
 			name = "Embed XPC Services";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7D7CB2A02FD5618900BFB76F /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchDaemons;
+			dstSubfolderSpec = 1;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D97EC3B2FD4806800B3A44E /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		7D2671992FCE091D003B226F /* XPCFilePreview.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = XPCFilePreview.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
 		7D4C3F3C2FCDF6F000F3D24C /* XPCFoundation.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = XPCFoundation.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
 		7D97EC2C2FD47D3500B3A44E /* MenuBarSystemStatus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MenuBarSystemStatus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = MenuBarSystemStatusDaemon; sourceTree = BUILT_PRODUCTS_DIR; };
 		7DA625A42FCDB8CA00D6179B /* XPC-main.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "XPC-main.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = XPCSystemInfo.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -81,6 +108,13 @@
 				XPCFoundationProtocol.swift,
 			);
 			target = 7DA625A32FCDB8CA00D6179B /* XPC-main */;
+		};
+		7D7CB2A62FD561DC00BFB76F /* Exceptions for "MenuBarSystemStatusDaemon" folder in "MenuBarSystemStatus" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				DaemonProtocol.swift,
+			);
+			target = 7D97EC2B2FD47D3500B3A44E /* MenuBarSystemStatus */;
 		};
 		7DB733362FCEBD870077DBB4 /* Exceptions for "XPC-main" folder in "XPCFoundation" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -119,6 +153,19 @@
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		7D7CB2AD2FD5666D00BFB76F /* Exceptions for "MenuBarSystemStatusDaemon" folder in "Copy Files" phase from "MenuBarSystemStatus" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			attributesByRelativePath = {
+				com.tomark.MenuBarSystemStatus.Daemon.plist = (CodeSignOnCopy, );
+			};
+			buildPhase = 7D7CB2A02FD5618900BFB76F /* CopyFiles */;
+			membershipExceptions = (
+				com.tomark.MenuBarSystemStatus.Daemon.plist,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		7D26719A2FCE091D003B226F /* XPCFilePreview */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -141,6 +188,15 @@
 		7D97EC2D2FD47D3500B3A44E /* MenuBarSystemStatus */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MenuBarSystemStatus;
+			sourceTree = "<group>";
+		};
+		7D97EC3E2FD4806800B3A44E /* MenuBarSystemStatusDaemon */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7D7CB2A62FD561DC00BFB76F /* Exceptions for "MenuBarSystemStatusDaemon" folder in "MenuBarSystemStatus" target */,
+				7D7CB2AD2FD5666D00BFB76F /* Exceptions for "MenuBarSystemStatusDaemon" folder in "Copy Files" phase from "MenuBarSystemStatus" target */,
+			);
+			path = MenuBarSystemStatusDaemon;
 			sourceTree = "<group>";
 		};
 		7DA625A52FCDB8CA00D6179B /* XPC-main */ = {
@@ -185,6 +241,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7D97EC3A2FD4806800B3A44E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		7DA625A12FCDB8CA00D6179B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -210,6 +273,7 @@
 				7D26719A2FCE091D003B226F /* XPCFilePreview */,
 				7DECA99E2FD058A500807B1D /* XPCSystemInfo */,
 				7D97EC2D2FD47D3500B3A44E /* MenuBarSystemStatus */,
+				7D97EC3E2FD4806800B3A44E /* MenuBarSystemStatusDaemon */,
 				7DD479842FC726950041AA80 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -222,6 +286,7 @@
 				7D2671992FCE091D003B226F /* XPCFilePreview.xpc */,
 				7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */,
 				7D97EC2C2FD47D3500B3A44E /* MenuBarSystemStatus.app */,
+				7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -280,10 +345,12 @@
 				7D97EC282FD47D3500B3A44E /* Sources */,
 				7D97EC292FD47D3500B3A44E /* Frameworks */,
 				7D97EC2A2FD47D3500B3A44E /* Resources */,
+				7D7CB2A02FD5618900BFB76F /* CopyFiles */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				7D7CB2AF2FD566DC00BFB76F /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				7D97EC2D2FD47D3500B3A44E /* MenuBarSystemStatus */,
@@ -294,6 +361,28 @@
 			productName = MenuBarSystemStatus;
 			productReference = 7D97EC2C2FD47D3500B3A44E /* MenuBarSystemStatus.app */;
 			productType = "com.apple.product-type.application";
+		};
+		7D97EC3C2FD4806800B3A44E /* MenuBarSystemStatusDaemon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D97EC412FD4806800B3A44E /* Build configuration list for PBXNativeTarget "MenuBarSystemStatusDaemon" */;
+			buildPhases = (
+				7D97EC392FD4806800B3A44E /* Sources */,
+				7D97EC3A2FD4806800B3A44E /* Frameworks */,
+				7D97EC3B2FD4806800B3A44E /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7D97EC3E2FD4806800B3A44E /* MenuBarSystemStatusDaemon */,
+			);
+			name = MenuBarSystemStatusDaemon;
+			packageProductDependencies = (
+			);
+			productName = MenuBarSystemStatusDaemon;
+			productReference = 7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */;
+			productType = "com.apple.product-type.tool";
 		};
 		7DA625A32FCDB8CA00D6179B /* XPC-main */ = {
 			isa = PBXNativeTarget;
@@ -362,6 +451,9 @@
 					7D97EC2B2FD47D3500B3A44E = {
 						CreatedOnToolsVersion = 26.4.1;
 					};
+					7D97EC3C2FD4806800B3A44E = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
 					7DA625A32FCDB8CA00D6179B = {
 						CreatedOnToolsVersion = 26.4.1;
 					};
@@ -389,6 +481,7 @@
 				7D2671982FCE091D003B226F /* XPCFilePreview */,
 				7DECA99C2FD058A500807B1D /* XPCSystemInfo */,
 				7D97EC2B2FD47D3500B3A44E /* MenuBarSystemStatus */,
+				7D97EC3C2FD4806800B3A44E /* MenuBarSystemStatusDaemon */,
 			);
 		};
 /* End PBXProject section */
@@ -412,6 +505,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7D7CB2B02FD5670600BFB76F /* MenuBarSystemStatusDaemon in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -453,6 +547,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7D97EC392FD4806800B3A44E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		7DA625A02FCDB8CA00D6179B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -479,6 +580,11 @@
 			isa = PBXTargetDependency;
 			target = 7D4C3F3B2FCDF6F000F3D24C /* XPCFoundation */;
 			targetProxy = 7D4C3F452FCDF6F000F3D24C /* PBXContainerItemProxy */;
+		};
+		7D7CB2AF2FD566DC00BFB76F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7D97EC3C2FD4806800B3A44E /* MenuBarSystemStatusDaemon */;
+			targetProxy = 7D7CB2AE2FD566DC00BFB76F /* PBXContainerItemProxy */;
 		};
 		7DECA9A72FD058A500807B1D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -619,6 +725,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MenuBarSystemStatus/MenuBarSystemStatus.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -651,6 +758,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MenuBarSystemStatus/MenuBarSystemStatus.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -673,6 +781,42 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7D97EC422FD4806800B3A44E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_OUTPUT_FORMAT = binary;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.MenuBarSystemStatus.Daemon;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7D97EC432FD4806800B3A44E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_OUTPUT_FORMAT = binary;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomark.MenuBarSystemStatus.Daemon;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 			};
@@ -980,6 +1124,15 @@
 			buildConfigurations = (
 				7D97EC342FD47D3600B3A44E /* Debug */,
 				7D97EC352FD47D3600B3A44E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D97EC412FD4806800B3A44E /* Build configuration list for PBXNativeTarget "MenuBarSystemStatusDaemon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D97EC422FD4806800B3A44E /* Debug */,
+				7D97EC432FD4806800B3A44E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

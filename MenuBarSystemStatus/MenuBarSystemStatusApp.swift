@@ -16,13 +16,142 @@ struct MenuBarSystemStatusApp: App {
     var body: some Scene {
         MenuBarExtra("System Status", systemImage: "graph.2d") {
             VStack {
-                LaunchAtLoginToggle()
+                MenuBarContentView()
                 Button("Exit") { NSApp.terminate(nil) }
             }
             .padding()
-            .frame(width: 220)
+            .frame(width: 300)
         }
         .menuBarExtraStyle(.window)
     }
     
+}
+
+struct MenuBarContentView: View {
+    
+    let daemonServiceName = "com.tomark.MenuBarSystemStatus.Daemon"
+    var daemonServicePlist: String {
+        daemonServiceName + ".plist"
+    }
+    
+    @State private var daemonRegistered: Bool = false
+    @State private var daemonApproved: Bool = false
+    @State private var launchAtLogin: Bool = false
+    
+    @State private var testResult: Int?
+    
+    var body: some View {
+        VStack {
+            LaunchAtLoginToggle()
+            
+            HStack {
+                Text("Daemon Is Registered:")
+                Image(systemName: daemonRegistered ? "checkmark.square.fill" : "x.square.fill")
+                    .foregroundColor(daemonRegistered ? Color.green : Color.red)
+            }
+            
+            HStack {
+                Text("Daemon Is Approved:")
+                Image(systemName: daemonApproved ? "checkmark.square.fill" : "x.square.fill")
+                    .foregroundColor(daemonApproved ? Color.green : Color.red)
+            }
+            
+            Button("Register Daemon Service") {
+                print("Registering \(daemonServicePlist)")
+                let service = SMAppService.daemon(plistName: daemonServicePlist)
+                
+                do {
+                    try service.register()
+                    print("Successfully registered \(service)")
+                    checkStatus()
+                } catch {
+                    print("Unable to register \(error)")
+                }
+            }
+            
+            Button("Unregister Daemon Service") {
+                print("Unregistering \(daemonServicePlist)")
+                let service = SMAppService.daemon(plistName: daemonServicePlist)
+                
+                do {
+                    try service.unregister()
+                    print("Successfully unregistered \(service)")
+                    daemonRegistered = false
+                    daemonApproved = false
+                    testResult = nil
+                } catch {
+                    print("Unable to unregister \(error)")
+                }
+            }
+            
+            Button("Check Daemon Status") {
+                checkStatus()
+            }
+            
+            if daemonRegistered && daemonApproved {
+                Button("Test Daemon") {
+                    print("TEST: Sending Daemon Request")
+                    
+                    let connection = NSXPCConnection(machServiceName: daemonServiceName)
+                    print("TEST: Connection: \(connection)")
+                    
+                    connection.remoteObjectInterface = NSXPCInterface(with: DaemonProtocol.self)
+                    connection.interruptionHandler = {
+                        print("TEST: XPC connection interrupted")
+                    }
+                    connection.invalidationHandler = {
+                        print("TEST: XPC connection invalidated")
+                    }
+                    connection.resume()
+                    print("TEST: Connection resumed")
+                    
+                    if let proxy = connection.remoteObjectProxy as? DaemonProtocol {
+                        print("TEST: Proxy: \(proxy)")
+                        proxy.performCalculation(firstNumber: 23, secondNumber: 19) { result in
+                            print("Result of calculation is: \(result)")
+                            testResult = result
+                        }
+                        print("TEST: Done")
+                    }
+                    
+                    // connection.invalidate()
+                }
+            }
+            
+            if testResult != nil {
+                Text("Test Result: \(testResult!)")
+            }
+        }
+        .padding()
+        .navigationTitle("LaunchDaemon Testing")
+        .onAppear() {
+            checkStatus()
+        }
+    }
+    
+    func checkStatus() {
+        print("Checking Daemon Service Status")
+        let service = SMAppService.daemon(plistName: daemonServicePlist)
+        print("Daemon Service Status: \(service.status)")
+
+        switch service.status {
+        case .enabled:
+            print("Daemon Service is enabled and approved")
+            daemonRegistered = true
+            daemonApproved = true
+        case .requiresApproval:
+            print("Daemon Service requires approval")
+            daemonRegistered = true
+            daemonApproved = false
+            SMAppService.openSystemSettingsLoginItems()
+        case .notRegistered, .notFound:
+            print("Daemon Service is not registered")
+            daemonRegistered = false
+            daemonApproved = false
+        @unknown default:
+            print("Daemon Service has unknown status")
+            daemonRegistered = false
+            daemonApproved = false
+        }
+    }
 }
