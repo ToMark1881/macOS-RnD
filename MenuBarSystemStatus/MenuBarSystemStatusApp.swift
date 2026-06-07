@@ -104,14 +104,22 @@ struct MenuBarContentView: View {
                     }
                     connection.resume()
                     print("TEST: Connection resumed")
-                    
-                    if let proxy = connection.remoteObjectProxy as? DaemonProtocol {
+
+                    let proxy = connection.remoteObjectProxyWithErrorHandler { error in
+                        print("TEST: XPC error: \(error)")
+                    } as? DaemonProtocol
+
+                    if let proxy {
                         print("TEST: Proxy: \(proxy)")
                         proxy.performCalculation(firstNumber: 23, secondNumber: 19) { result in
                             print("Result of calculation is: \(result)")
-                            testResult = result
+                            DispatchQueue.main.async {
+                                testResult = result
+                            }
                         }
                         print("TEST: Done")
+                    } else {
+                        print("TEST: Failed to create proxy")
                     }
                     
                     // connection.invalidate()
@@ -120,6 +128,10 @@ struct MenuBarContentView: View {
             
             if testResult != nil {
                 Text("Test Result: \(testResult!)")
+                
+                Button("Clear result") {
+                    testResult = nil
+                }
             }
         }
         .padding()

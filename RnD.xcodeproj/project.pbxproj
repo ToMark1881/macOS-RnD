@@ -9,8 +9,7 @@
 /* Begin PBXBuildFile section */
 		7D2671A22FCE091D003B226F /* XPCFilePreview.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7D2671992FCE091D003B226F /* XPCFilePreview.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		7D4C3F482FCDF6F000F3D24C /* XPCFoundation.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7D4C3F3C2FCDF6F000F3D24C /* XPCFoundation.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		7D7CB2B02FD5670600BFB76F /* MenuBarSystemStatusDaemon in Resources */ = {isa = PBXBuildFile; fileRef = 7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */; };
-		7D7CB2B32FD56BC900BFB76F /* MenuBarSystemStatusDaemon in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		7D7BE0B12FD577D500D11C3A /* MenuBarSystemStatusDaemon in Resources */ = {isa = PBXBuildFile; fileRef = 7D97EC3D2FD4806800B3A44E /* MenuBarSystemStatusDaemon */; };
 		7DECA9A82FD058A500807B1D /* XPCSystemInfo.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = 7DECA99D2FD058A500807B1D /* XPCSystemInfo.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
@@ -59,22 +58,12 @@
 			name = "Embed XPC Services";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		7D7CB2A02FD5618900BFB76F /* CopyFiles */ = {
+		7D7BE0AE2FD5775600D11C3A /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = Contents/Library/LaunchDaemons;
 			dstSubfolderSpec = 1;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		7D7CB2B22FD56BBF00BFB76F /* CopyFiles */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 6;
-			files = (
-				7D7CB2B32FD56BC900BFB76F /* MenuBarSystemStatusDaemon in CopyFiles */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -165,12 +154,12 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
-		7D7CB2AD2FD5666D00BFB76F /* Exceptions for "MenuBarSystemStatusDaemon" folder in "Copy Files" phase from "MenuBarSystemStatus" target */ = {
+		7D7BE0B02FD5776C00D11C3A /* Exceptions for "MenuBarSystemStatusDaemon" folder in "Copy Files" phase from "MenuBarSystemStatus" target */ = {
 			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
 			attributesByRelativePath = {
 				com.tomark.MenuBarSystemStatus.Daemon.plist = (CodeSignOnCopy, );
 			};
-			buildPhase = 7D7CB2A02FD5618900BFB76F /* CopyFiles */;
+			buildPhase = 7D7BE0AE2FD5775600D11C3A /* CopyFiles */;
 			membershipExceptions = (
 				com.tomark.MenuBarSystemStatus.Daemon.plist,
 			);
@@ -205,7 +194,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				7D7CB2A62FD561DC00BFB76F /* Exceptions for "MenuBarSystemStatusDaemon" folder in "MenuBarSystemStatus" target */,
-				7D7CB2AD2FD5666D00BFB76F /* Exceptions for "MenuBarSystemStatusDaemon" folder in "Copy Files" phase from "MenuBarSystemStatus" target */,
+				7D7BE0B02FD5776C00D11C3A /* Exceptions for "MenuBarSystemStatusDaemon" folder in "Copy Files" phase from "MenuBarSystemStatus" target */,
 			);
 			path = MenuBarSystemStatusDaemon;
 			sourceTree = "<group>";
@@ -356,8 +345,7 @@
 				7D97EC282FD47D3500B3A44E /* Sources */,
 				7D97EC292FD47D3500B3A44E /* Frameworks */,
 				7D97EC2A2FD47D3500B3A44E /* Resources */,
-				7D7CB2A02FD5618900BFB76F /* CopyFiles */,
-				7D7CB2B22FD56BBF00BFB76F /* CopyFiles */,
+				7D7BE0AE2FD5775600D11C3A /* CopyFiles */,
 			);
 			buildRules = (
 			);
@@ -517,7 +505,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7D7CB2B02FD5670600BFB76F /* MenuBarSystemStatusDaemon in Resources */,
+				7D7BE0B12FD577D500D11C3A /* MenuBarSystemStatusDaemon in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

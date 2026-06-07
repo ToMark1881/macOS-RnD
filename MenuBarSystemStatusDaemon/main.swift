@@ -8,7 +8,7 @@
 import Foundation
 import os
 
-let logger = Logger(subsystem: "com.tomark.MenuBarSystemStatusDaemon", category: "Default")
+let logger = Logger(subsystem: "com.tomark.MenuBarSystemStatus.Daemon", category: "Default")
 
 class ServiceDelegate: NSObject, NSXPCListenerDelegate {
 
@@ -25,6 +25,10 @@ class ServiceDelegate: NSObject, NSXPCListenerDelegate {
         newConnection.exportedInterface = NSXPCInterface(with: DaemonProtocol.self)
         let exportedObject = Daemon()
         newConnection.exportedObject = exportedObject
+        
+        let requirement = "identifier \"com.tomark.MenuBarSystemStatus\""
+        newConnection.setCodeSigningRequirement(requirement)
+        
         newConnection.resume()
         logger.info("Connection configured and resumed")
         return true
