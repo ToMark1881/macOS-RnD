@@ -22,7 +22,7 @@ class ServiceDelegate: NSObject, NSXPCListenerDelegate {
         newConnection.invalidationHandler = {
             logger.error("Connection invalidated")
         }
-        newConnection.exportedInterface = NSXPCInterface(with: DaemonProtocol.self)
+        newConnection.exportedInterface = .daemonProtocol()
         let exportedObject = Daemon()
         newConnection.exportedObject = exportedObject
         

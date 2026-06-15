@@ -39,6 +39,7 @@ struct MenuBarContentView: View {
     @State private var launchAtLogin: Bool = false
     
     @State private var testResult: Int?
+    @State private var systemStatistic: SystemStatistics?
     
     var body: some View {
         VStack {
@@ -95,7 +96,7 @@ struct MenuBarContentView: View {
                     let connection = NSXPCConnection(machServiceName: daemonServiceName)
                     print("TEST: Connection: \(connection)")
                     
-                    connection.remoteObjectInterface = NSXPCInterface(with: DaemonProtocol.self)
+                    connection.remoteObjectInterface = .daemonProtocol()
                     connection.interruptionHandler = {
                         print("TEST: XPC connection interrupted")
                     }
@@ -124,6 +125,41 @@ struct MenuBarContentView: View {
                     
                     // connection.invalidate()
                 }
+                
+                Button("Get system info") {
+                    print("TEST: Sending Daemon Request")
+                    
+                    let connection = NSXPCConnection(machServiceName: daemonServiceName)
+                    print("TEST: Connection: \(connection)")
+                    
+                    connection.remoteObjectInterface = .daemonProtocol()
+                    connection.interruptionHandler = {
+                        print("TEST: XPC connection interrupted")
+                    }
+                    connection.invalidationHandler = {
+                        print("TEST: XPC connection invalidated")
+                    }
+                    connection.resume()
+                    print("TEST: Connection resumed")
+
+                    let proxy = connection.remoteObjectProxyWithErrorHandler { error in
+                        print("TEST: XPC error: \(error)")
+                    } as? DaemonProtocol
+
+                    if let proxy {
+                        print("TEST: Proxy: \(proxy)")
+                        proxy.getSystemStats { stats in
+                            DispatchQueue.main.async {
+                                systemStatistic = stats
+                            }
+                        }
+                        print("TEST: Done")
+                    } else {
+                        print("TEST: Failed to create proxy")
+                    }
+                    
+                    // connection.invalidate()
+                }
             }
             
             if testResult != nil {
@@ -131,6 +167,16 @@ struct MenuBarContentView: View {
                 
                 Button("Clear result") {
                     testResult = nil
+                }
+            }
+            
+            if let systemStatistic {
+                VStack {
+                    Text("CPU: \(systemStatistic.cpu)%")
+                    Text("Memory: \(systemStatistic.memPercent)%")
+                    Text("Load: \(systemStatistic.memUsedBytes)")
+                    Text("Free: \(systemStatistic.memTotalBytes - systemStatistic.memUsedBytes)")
+                    Text("All: \(systemStatistic.memTotalBytes)")
                 }
             }
         }
